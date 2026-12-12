@@ -1,0 +1,234 @@
+{
+  "numericas": {
+    "edad": {
+      "min": 15.0,
+      "p1": 15.0,
+      "mediana": 36.0,
+      "p99": 84.0,
+      "max": 97.0
+    },
+    "imc": {
+      "min": 12.543326400566242,
+      "p1": 18.17442978165895,
+      "mediana": 26.629241694123703,
+      "p99": 41.0322072910688,
+      "max": 68.79218035923054
+    },
+    "perimetro_abdominal": {
+      "min": 55.0,
+      "p1": 67.0,
+      "mediana": 90.8,
+      "p99": 121.5,
+      "max": 167.3
+    },
+    "presion_sistolica": {
+      "min": 60.0,
+      "p1": 87.0,
+      "mediana": 115.5,
+      "p99": 173.5,
+      "max": 220.0
+    },
+    "presion_diastolica": {
+      "min": 40.0,
+      "p1": 52.0,
+      "mediana": 72.5,
+      "p99": 101.5,
+      "max": 149.0
+    },
+    "altitud_m": {
+      "min": 1.0,
+      "p1": 9.0,
+      "mediana": 549.0,
+      "p99": 4310.0,
+      "max": 5053.0
+    },
+    "phq9_total": {
+      "min": 0.0,
+      "p1": 0.0,
+      "mediana": 1.0,
+      "p99": 20.0,
+      "max": 27.0
+    },
+    "dias_ensalada_semana": {
+      "min": 0.0,
+      "p1": 0.0,
+      "mediana": 2.0,
+      "p99": 7.0,
+      "max": 7.0
+    }
+  },
+  "nominales": {
+    "seguro_tipo": {
+      "valores": [
+        "SIS",
+        "Otro",
+        "EsSalud",
+        "Ninguno"
+      ],
+      "etiquetas": {
+        "SIS": "SIS",
+        "Otro": "Otro",
+        "EsSalud": "EsSalud",
+        "Ninguno": "Ninguno"
+      }
+    },
+    "nivel_educativo": {
+      "valores": [
+        "0.0",
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0",
+        "5.0"
+      ],
+      "etiquetas": {
+        "0.0": "Sin nivel",
+        "1.0": "Inicial",
+        "2.0": "Primaria",
+        "3.0": "Secundaria",
+        "4.0": "Superior no universitaria",
+        "5.0": "Superior universitaria"
+      }
+    },
+    "departamento": {
+      "valores": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "etiquetas": {
+        "1": "Amazonas",
+        "2": "Áncash",
+        "3": "Apurímac",
+        "4": "Arequipa",
+        "5": "Ayacucho",
+        "6": "Cajamarca",
+        "7": "Callao",
+        "8": "Cusco",
+        "9": "Huancavelica",
+        "10": "Huánuco",
+        "11": "Ica",
+        "12": "Junín",
+        "13": "La Libertad",
+        "14": "Lambayeque",
+        "15": "Lima",
+        "16": "Loreto",
+        "17": "Madre de Dios",
+        "18": "Moquegua",
+        "19": "Pasco",
+        "20": "Piura",
+        "21": "Puno",
+        "22": "San Martín",
+        "23": "Tacna",
+        "24": "Tumbes",
+        "25": "Ucayali"
+      }
+    },
+    "quintil_riqueza": {
+      "valores": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "etiquetas": {
+        "1": "Quintil 1 (más pobre)",
+        "2": "Quintil 2",
+        "3": "Quintil 3",
+        "4": "Quintil 4",
+        "5": "Quintil 5 (más rico)"
+      }
+    },
+    "region_natural": {
+      "valores": [
+        "Selva",
+        "Sierra",
+        "Resto Costa",
+        "Lima Metropolitana"
+      ],
+      "etiquetas": {
+        "Selva": "Selva",
+        "Sierra": "Sierra",
+        "Resto Costa": "Resto Costa",
+        "Lima Metropolitana": "Lima Metropolitana"
+      }
+    }
+  },
+  "altitud_mediana_por_departamento": {
+    "1": 1355.0,
+    "10": 2065.0,
+    "11": 390.0,
+    "12": 3244.0,
+    "13": 124.0,
+    "14": 34.0,
+    "15": 152.0,
+    "16": 111.0,
+    "17": 208.0,
+    "18": 1382.0,
+    "19": 3385.0,
+    "2": 2550.0,
+    "20": 65.0,
+    "21": 3857.0,
+    "22": 421.0,
+    "23": 562.0,
+    "24": 17.0,
+    "25": 162.0,
+    "3": 3171.0,
+    "4": 2441.0,
+    "5": 2931.0,
+    "6": 2632.0,
+    "7": 43.0,
+    "8": 3438.0,
+    "9": 3597.0
+  },
+  "region_sugerida_por_departamento": {
+    "1": "Selva",
+    "10": "Sierra",
+    "11": "Resto Costa",
+    "12": "Sierra",
+    "13": "Resto Costa",
+    "14": "Resto Costa",
+    "15": "Lima Metropolitana",
+    "16": "Selva",
+    "17": "Selva",
+    "18": "Resto Costa",
+    "19": "Sierra",
+    "2": "Sierra",
+    "20": "Resto Costa",
+    "21": "Sierra",
+    "22": "Selva",
+    "23": "Resto Costa",
+    "24": "Resto Costa",
+    "25": "Selva",
+    "3": "Sierra",
+    "4": "Sierra",
+    "5": "Sierra",
+    "6": "Sierra",
+    "7": "Lima Metropolitana",
+    "8": "Sierra",
+    "9": "Sierra"
+  }
+}

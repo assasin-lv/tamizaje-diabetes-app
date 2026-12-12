@@ -1,0 +1,119 @@
+{
+  "formato": "tamizaje-diabetes-v1",
+  "fecha": "2026-12-11T12:48:36",
+  "modelo": {
+    "nombre": "XGBoost (pipeline: preprocesador + XGBClassifier), sin SMOTE, sin pesos, sin calibrar",
+    "fecha": "2026-12-11 09:27:23",
+    "umbrales": {
+      "alerta": 0.029733097180724144,
+      "prioritario": 0.1402517574727536
+    }
+  },
+  "id": "caso-alto",
+  "entradas": {
+    "edad": 70,
+    "sexo_mujer": {
+      "etiqueta": "Mujer",
+      "codigo": 1
+    },
+    "nivel_educativo": {
+      "etiqueta": "Secundaria",
+      "codigo": "3.0"
+    },
+    "departamento": {
+      "etiqueta": "Lima",
+      "codigo": "15"
+    },
+    "region_natural": {
+      "etiqueta": "Lima Metropolitana",
+      "codigo": "Lima Metropolitana"
+    },
+    "altitud_m": 152.0,
+    "quintil_riqueza": {
+      "etiqueta": "Quintil 3",
+      "codigo": "3"
+    },
+    "seguro_tipo": {
+      "etiqueta": "SIS",
+      "codigo": "SIS"
+    },
+    "imc": 32.0,
+    "perimetro_abdominal": 105.0,
+    "presion_sistolica": 116.0,
+    "presion_diastolica": 72.0,
+    "hipertension_dx": {
+      "etiqueta": "Sí",
+      "codigo": 1
+    },
+    "phq9_total": 1,
+    "dias_ensalada_semana": 2
+  },
+  "resultado": {
+    "probabilidad": 0.24776794016361237,
+    "nivel": "alto",
+    "veces_promedio": 6.513416826288681,
+    "top_porcentaje": 1.6599418501064278,
+    "banda": {
+      "desde": 0.1402517574727536,
+      "hasta": 0.3,
+      "porcentaje_diabetes": 21.99710564399421,
+      "n": 1382
+    },
+    "factores_principales": {
+      "suben": [
+        {
+          "variable": "hipertension_dx",
+          "nombre": "Hipertensión diagnosticada",
+          "contribucion_shap": 1.006455421447754
+        },
+        {
+          "variable": "edad",
+          "nombre": "Edad",
+          "contribucion_shap": 0.9051621556282043
+        },
+        {
+          "variable": "perimetro_abdominal",
+          "nombre": "Perímetro abdominal",
+          "contribucion_shap": 0.2851237952709198
+        },
+        {
+          "variable": "altitud_m",
+          "nombre": "Altitud de residencia",
+          "contribucion_shap": 0.21902576088905334
+        },
+        {
+          "variable": "quintil_riqueza",
+          "nombre": "Quintil de riqueza",
+          "contribucion_shap": 0.11546601355075836
+        }
+      ],
+      "bajan": [
+        {
+          "variable": "phq9_total",
+          "nombre": "Puntaje de depresión (PHQ-9)",
+          "contribucion_shap": -0.16539138555526733
+        },
+        {
+          "variable": "imc",
+          "nombre": "Índice de masa corporal (IMC)",
+          "contribucion_shap": -0.13639508187770844
+        },
+        {
+          "variable": "presion_sistolica",
+          "nombre": "Presión sistólica",
+          "contribucion_shap": -0.08707991242408752
+        },
+        {
+          "variable": "dias_ensalada_semana",
+          "nombre": "Días de ensalada por semana",
+          "contribucion_shap": -0.032720550894737244
+        },
+        {
+          "variable": "departamento",
+          "nombre": "Departamento",
+          "contribucion_shap": -0.019521089270710945
+        }
+      ]
+    }
+  }
+}

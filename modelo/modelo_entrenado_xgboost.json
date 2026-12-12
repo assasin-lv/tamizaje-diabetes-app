@@ -1,0 +1,108 @@
+{
+  "modelo": "XGBoost (pipeline: preprocesador + XGBClassifier), sin SMOTE, sin pesos, sin calibrar",
+  "origen": "Notebook 12, Optuna 20 pruebas, 5 folds",
+  "fecha": "2026-12-11 09:27:23",
+  "entrenamiento": {
+    "periodo": "2019-2024",
+    "filas": 180708,
+    "positivos": 6179
+  },
+  "variables": [
+    "edad",
+    "imc",
+    "perimetro_abdominal",
+    "presion_sistolica",
+    "presion_diastolica",
+    "altitud_m",
+    "nivel_educativo",
+    "quintil_riqueza",
+    "phq9_total",
+    "dias_ensalada_semana",
+    "sexo_mujer",
+    "hipertension_dx",
+    "seguro_tipo",
+    "region_natural",
+    "departamento"
+  ],
+  "grupos": {
+    "numericas": [
+      "edad",
+      "imc",
+      "perimetro_abdominal",
+      "presion_sistolica",
+      "presion_diastolica",
+      "altitud_m",
+      "phq9_total",
+      "dias_ensalada_semana"
+    ],
+    "binarias": [
+      "sexo_mujer",
+      "hipertension_dx"
+    ],
+    "nominales": [
+      "seguro_tipo",
+      "nivel_educativo",
+      "departamento",
+      "quintil_riqueza",
+      "region_natural"
+    ]
+  },
+  "hiperparametros": {
+    "learning_rate": 0.03174347468144963,
+    "max_depth": 6,
+    "n_estimators": 382,
+    "subsample": 0.6239284843074858,
+    "colsample_bytree": 0.5064215349056991,
+    "reg_lambda": 0.039086383030298655,
+    "min_child_weight": 8
+  },
+  "hiperparametros_nb07": {
+    "learning_rate": 0.04139242,
+    "max_depth": 6,
+    "n_estimators": 399,
+    "subsample": 0.8509054294,
+    "colsample_bytree": 0.5513798753,
+    "reg_lambda": 0.0525092093,
+    "min_child_weight": 9
+  },
+  "umbrales": {
+    "unico_recall_0.80": 0.029733097180724144,
+    "f1_maximo": 0.1402517574727536,
+    "fijado_con": "OOF 2019-2024 (5 folds)"
+  },
+  "metricas_2025": {
+    "pr_auc": 0.1956046263177888,
+    "roc_auc": 0.8327602391070845,
+    "brier": 0.0332201090585251,
+    "umbral_unico": {
+      "VP": 897,
+      "FN": 230,
+      "FP": 7905,
+      "VN": 20595,
+      "recall": 0.7959183673469388,
+      "especificidad": 0.7226315789473684,
+      "vpp": 0.10190865712338106,
+      "f1": 0.1806828482223789,
+      "personas_por_caso": 9.812709030100335
+    },
+    "f1_maximo": {
+      "VP": 384,
+      "FN": 743,
+      "FP": 1241,
+      "VN": 27259,
+      "recall": 0.34072759538598046,
+      "especificidad": 0.9564561403508772,
+      "vpp": 0.2363076923076923,
+      "f1": 0.27906976744186046,
+      "personas_por_caso": 4.231770833333333
+    }
+  },
+  "versiones": {
+    "python": "3.8.10",
+    "sklearn": "1.3.2",
+    "xgboost": "2.1.4",
+    "pandas": "2.0.3",
+    "numpy": "1.24.4",
+    "joblib": "1.4.2"
+  }
+}
